@@ -387,8 +387,8 @@ with gr.Blocks(title=앱_제목) as 앱:
         상담파일 = gr.File(label="카드 명세서 엑셀 (선택)")
         gr.ChatInterface(fn=상담, additional_inputs=[상담파일],
                          examples=[["11월에 왜 이렇게 많이 썼어?", None], ["매달 나가는 돈을 줄이려면?", None], ["카페에 1년에 얼마 썼어?", None]])
-   with gr.Tab("정보"):
-       gr.Markdown("### 만든 사람: (하정)\n2026년 12월 ChatGPT + Python 자동화 과정에서 만든 도구입니다.") 
+    with gr.Tab("정보"):
+        gr.Markdown("### 만든 사람: (하정민)\n2026년 12월 ChatGPT + Python 자동화 과정에서 만든 도구입니다.") 
     
     with gr.Tab("예시 자료"):
         gr.Markdown("실습용 가상 자료입니다. 내려받아 다른 탭에 올려 보세요.")
